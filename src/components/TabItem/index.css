@@ -1,0 +1,17 @@
+
+.tab-item-container {
+  list-style-type: none;
+}
+
+.tab-btn {
+  border-width: 0px;
+  height: 70px;
+  width: 200px;
+  background-color: transparent;
+  font-size: 20px;
+  color: #ffffff;
+}
+.active-tab-btn {
+  color: #fec653;
+  text-decoration: underline;
+}
